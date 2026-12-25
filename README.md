@@ -3,7 +3,12 @@
 Tafsirs that the Quran app downloads. The files are in the release named [content](../../releases/tag/content):
 one SQLite file for each tafsir, and `manifest.json`, the list that the app reads.
 
-The texts are unchanged. Only their format is: the HTML of the source is turned into plain text with paragraphs and headings.
+The authors' words are unchanged. What is different from the source:
+
+- HTML is turned into plain text with paragraphs and headings; rows of stars between passages are left out, and brackets around
+  Quran quotes and ayah numbers are made the same in all files.
+- The notes that modern editors added in double square brackets (variants of the manuscripts, references) are left out of the
+  public domain texts: they are not the authors' work.
 
 ## Sources and licences
 
