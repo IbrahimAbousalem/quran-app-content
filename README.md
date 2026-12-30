@@ -18,7 +18,7 @@ those on each tafsir's QUL page, read on 26 December 2026. QUL marks "public dom
 | Tafsir | Author | Text from | Licence |
 | --- | --- | --- | --- |
 | [Tafsir Ibn Kathir](https://qul.tarteel.ai/resources/tafsir/tafsir-ibn-kathir-arabic?tab=licence) | Ibn Kathir (d. 774 AH) | [tafsir.app](https://tafsir.app/) | Public domain |
-| [Tafsir As-Saadi](https://qul.tarteel.ai/resources/tafsir/tafsir-as-saadi-arabic?tab=licence) | Abd al-Rahman ibn Nasir al-Sa'di (d. 1376 AH) | [QuranEnc.com](https://quranenc.com/en/browse/arabic_saadi), version 1697223173 | [QuranEnc.com terms](https://quranenc.com/en/home#transes) |
+| [Tafsir As-Saadi](https://qul.tarteel.ai/resources/tafsir/tafsir-as-saadi-arabic?tab=licence) | Abd al-Rahman ibn Nasir al-Sa'di (d. 1376 AH) | [QuranEnc.com](https://quranenc.com/en/browse/arabic_saadi), version 1798451251 | [QuranEnc.com terms](https://quranenc.com/en/home#transes) |
 | [Tafsir Al-Jalalayn](https://qul.tarteel.ai/resources/tafsir/tafsir-jalalayn-arabic?tab=licence) | Jalal al-Din al-Mahalli (d. 864 AH), Jalal al-Din al-Suyuti (d. 911 AH) | [tafsir.app](https://tafsir.app/) | Public domain |
 | [Tafsir At-Tabari](https://qul.tarteel.ai/resources/tafsir/tafsir-al-tabari?tab=licence) | Ibn Jarir al-Tabari (d. 310 AH) | [tafsir.app](https://tafsir.app/) | Public domain |
 | [Tafsir Al-Qurtubi](https://qul.tarteel.ai/resources/tafsir/tafseer-al-qurtubi?tab=licence) | al-Qurtubi (d. 671 AH) | [tafsir.app](https://tafsir.app/) | Public domain |
